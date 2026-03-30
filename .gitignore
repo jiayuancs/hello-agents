@@ -163,3 +163,6 @@ cython_debug/
 
 # 忽略各种文件夹下codex AGENRS.md
 AGENTS.md
+
+# 忽略合并后的内容
+docs_merged/
